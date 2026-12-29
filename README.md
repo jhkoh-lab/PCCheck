@@ -1,2 +1,16 @@
-# PCCheck
-Windows 보안 설정과 빠른 검사를 단계별로 안내합니다. 실행 파일과 안내문은 Releases에서 받으세요.
+# PCCheck 2.0
+
+Windows 보안에서 실시간 보호, 변조 방지, 업데이트와 검사를 단계별로 확인하는 한국어 안내 도구입니다.
+
+**[PCCheck.exe 다운로드](https://github.com/jhkoh-lab/PCCheck/raw/refs/heads/main/PCCheck.exe)** · [사용 안내](./PCCheck_Guide.txt)
+
+1. 작업 중인 문서를 저장하고 외부 USB를 분리합니다.
+2. PCCheck.exe를 실행하고 안내창의 지시에 따라 Windows 보안에서 설정을 확인합니다.
+3. **빠른 검사**를 직접 누릅니다. 검사와 격리는 Windows 보안에서 진행됩니다.
+4. 결과가 미확인으로 표시되면 Windows 보안에서 검사 시간과 보호 기록을 확인합니다. 전체 검사는 선택 사항입니다.
+
+Microsoft 공식 프로그램이 아니며 디지털 서명이 없습니다. 보안 경고가 나타나면 출처를 먼저 확인하세요. 정책이나 권한에 따라 자동 확인이 제한될 수 있습니다. USB 자료 복구 기능은 포함하지 않습니다.
+
+### 실행 파일 확인
+
+SHA-256 `F57CEF0BBB9D2EAE79AB1E2A9E4C0BFBCD670872326A8868074B78F069633776`
